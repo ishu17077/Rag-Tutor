@@ -49,7 +49,7 @@ jmespath==1.1.0
 joblib==1.5.3
 jsonpatch==1.33
 jsonpointer==3.0.0
-langchain==0.1.4
+langchain==0.3.30
 langchain-community==0.0.16
 langchain-core==0.1.23
 langsmith==0.0.87
